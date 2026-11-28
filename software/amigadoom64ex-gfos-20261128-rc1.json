@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "amigadoom64ex",
+ "version": "gfos-20261128-rc1",
+ "file": "Doom64EX-Classic-gfos-20261128-rc1-68040.lha",
+ "size": 4722309,
+ "sha256": "06b319c9ee04541654130c1cd2d85629c0e363c32a087d5538bff5945c7fc3fa",
+ "notes": "Doom64EX Classic for GFOS on 68040 with FPU, GFOpenGPU OpenGL and SDL3. The exact game binary reached MAP01 with keyboard input in a GFOS lab. Includes WadGen, corresponding source and licences. Requires a player-supplied original Doom 64 cartridge dump. The GFOS audio backend uses GFOpenSynth.",
+ "released": "2026-11-28",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/amigadoom64ex-gfos-20261128-rc1/Doom64EX-Classic-gfos-20261128-rc1-68040.lha"
+}
