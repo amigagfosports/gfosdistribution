@@ -89,6 +89,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/amiganxengine-2.6.5-1f093d1-amigaos3/nxengine-evo-2.6.5-1f093d1-amigaos3-68040.lha",
    "notes": "NXEngine-evo for AmigaOS 3.2 and GFOS on 68040/68060 with FPU, GFOpenGPU SDL2 and AHI. Cave Story and Boss Rush have separate GlowIcons and share a 320x240 engine. Includes the native Installer, ReadMe, corresponding GPLv3 source and third-party codec notices. Game data is downloaded separately.",
    "released": "2026-11-27"
+  },
+  {
+   "name": "amigadoom64ex",
+   "version": "gfos-20261128-rc1",
+   "file": "Doom64EX-Classic-gfos-20261128-rc1-68040.lha",
+   "size": 4722309,
+   "sha256": "06b319c9ee04541654130c1cd2d85629c0e363c32a087d5538bff5945c7fc3fa",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/amigadoom64ex-gfos-20261128-rc1/Doom64EX-Classic-gfos-20261128-rc1-68040.lha",
+   "notes": "Doom64EX Classic for GFOS on 68040 with FPU, GFOpenGPU OpenGL and SDL3. The exact game binary reached MAP01 with keyboard input in a GFOS lab. Includes WadGen, corresponding source and licences. Requires a player-supplied original Doom 64 cartridge dump. The GFOS audio backend uses GFOpenSynth.",
+   "released": "2026-11-28"
   }
  ]
 }
