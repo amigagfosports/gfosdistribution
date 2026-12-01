@@ -621,6 +621,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "ltris",
+   "version": "2.0.4-amigaos3-rc1",
+   "file": "LTris-2.0.4-amigaos3-rc1-68040.lha",
+   "size": 1804122,
+   "sha256": "5e5330b7352fb6530548cfa1921ef3a233ce82de80e4324f04707cc18c0ee23e",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/ltris-2.0.4-amigaos3-rc1/LTris-2.0.4-amigaos3-rc1-68040.lha",
+   "notes": "LTris2 for GFOS on 68040, including the original game data. Publish with matching source (Distribution offer #76).",
+   "released": "2026-12-01"
+  },
+  {
    "name": "vectoroids-source",
    "version": "1.1.2-amigaos3-rc1",
    "file": "Vectoroids-1.1.2-amigaos3-rc1-source.tar.gz",
