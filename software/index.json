@@ -331,6 +331,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "tecnoballz-source",
+   "version": "0.93.1-amigaos3-rc1",
+   "file": "TecnoballZ-0.93.1-amigaos3-rc1-source.tar.gz",
+   "size": 2171545,
+   "sha256": "17744e566f74e90cbbe42a65e10929099f93f5a59150ea8e7a8718015c5f6f7c",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/tecnoballz-source-0.93.1-amigaos3-rc1/TecnoballZ-0.93.1-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for TecnoballZ 0.93.1-amigaos3-rc1, including the bundled libmikmod source and notices.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "tecnoballz",
    "version": "0.93.1-amigaos3-rc1",
    "file": "TecnoballZ-0.93.1-amigaos3-rc1-68040.lha",
