@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "inertiablast-source",
+ "version": "0.93-gfos1-rc1",
+ "file": "InertiaBlast-0.93-gfos1-rc1-source.tar.gz",
+ "size": 443480,
+ "sha256": "55665d450046de1ae4ceede8a964bceb1dffd6a5d1360bae98009d616edfac30",
+ "notes": "Corresponding source of the Inertia Blast GFOS 68040 release candidate, including its build recipe, data and original attribution. Publish with the matching game archive.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/inertiablast-source-0.93-gfos1-rc1/InertiaBlast-0.93-gfos1-rc1-source.tar.gz"
+}
