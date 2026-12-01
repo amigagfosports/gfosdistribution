@@ -311,6 +311,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "liquidwar5-source",
+   "version": "5.6.7-amigaos3-rc1",
+   "file": "LiquidWar5-5.6.7-amigaos3-rc1-source.tar.gz",
+   "size": 6821104,
+   "sha256": "739a438ce7a79ca1f155a81b53d0b390ecae1fe73fc57df6bc0bc41997c39e52",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/liquidwar5-source-5.6.7-amigaos3-rc1/LiquidWar5-5.6.7-amigaos3-rc1-source.tar.gz",
+   "notes": "Matching GPL source for Liquid War 5. Includes its original data inputs and the pinned GFOpenAllegro and ACGame sources.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "gnujump-source",
    "version": "1.0.8-amiga1-rc1",
    "file": "gnujump-1.0.8-amiga1-rc1-source.tar.gz",
