@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "crimsonfields-source",
+ "version": "0.5.3-amigaos3-rc2",
+ "file": "CrimsonFields-0.5.3-amigaos3-rc2-source.tar.gz",
+ "size": 1048421,
+ "sha256": "846977df8a2e53436f83e5dd45ed6a26d060ceb3494529e119899262559e8945",
+ "notes": "Matching GPL source, level sources, music credits and notices for the GFOS 68040 Crimson Fields release candidate.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/crimsonfields-source-0.5.3-amigaos3-rc2/CrimsonFields-0.5.3-amigaos3-rc2-source.tar.gz"
+}
