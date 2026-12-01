@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "abe-source",
+ "version": "1.1-amigaos3-rc1",
+ "file": "Abe-1.1-amigaos3-rc1-source.tar.gz",
+ "size": 3681970,
+ "sha256": "2e751e15b0ad59650de01b01950005272dcedf9759038be28eeb9e8a97a3196b",
+ "notes": "Complete corresponding source and build scripts for Abe 1.1-amigaos3-rc1, including libmikmod and its licence.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/abe-source-1.1-amigaos3-rc1/Abe-1.1-amigaos3-rc1-source.tar.gz"
+}
