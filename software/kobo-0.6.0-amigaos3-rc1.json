@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "kobo",
+ "version": "0.6.0-amigaos3-rc1",
+ "file": "kobodeluxe-0.6.0-amigaos3-rc1-68040.lha",
+ "size": 1736770,
+ "sha256": "289501c29a6c72cdcf6db459bd4f9b5baefb2c01aed771863fc0fb2bc16825e5",
+ "notes": "Kobo Deluxe for GFOS on 68040. Original data included, with native 320\u00d7240 gameplay. Publish with matching source (Distribution offer #64).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/kobo-0.6.0-amigaos3-rc1/kobodeluxe-0.6.0-amigaos3-rc1-68040.lha"
+}
