@@ -371,6 +371,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "lmarbles-source",
+   "version": "1.1.2-amigaos3-rc1",
+   "file": "LMarbles-1.1.2-amigaos3-rc1-source.tar.gz",
+   "size": 1081016,
+   "sha256": "fa5e8040a6d2686eb263edc9e300fedc0b1a127b9c19aae388ad3d96d4d499ae",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lmarbles-source-1.1.2-amigaos3-rc1/LMarbles-1.1.2-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for LMarbles 1.1.2-amigaos3-rc1.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "kobo-source",
    "version": "0.6.0-amigaos3-rc1",
    "file": "kobodeluxe-0.6.0-amigaos3-rc1-source.tar.gz",
