@@ -672,6 +672,16 @@
   },
   {
    "name": "powdertoy-source",
+   "version": "100.1.400-amigaos3-rc2",
+   "file": "ThePowderToy-100.1.400-amigaos3-rc2-source.tar.gz",
+   "size": 1887908,
+   "sha256": "529d2bc0948c002a6be3ff2138940fd374ee24cef2a0068c29a70cd61b208376",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/powdertoy-source-100.1.400-amigaos3-rc2/ThePowderToy-100.1.400-amigaos3-rc2-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for The Powder Toy 100.1.400-amigaos3-rc2, including the exact GFOpenBZip2 and upstream bzip2 sources.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "powdertoy-source",
    "version": "100.1.400-amigaos3-rc3",
    "file": "ThePowderToy-100.1.400-amigaos3-rc3-source.tar.gz",
    "size": 1888024,
