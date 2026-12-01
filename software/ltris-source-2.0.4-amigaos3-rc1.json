@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "ltris-source",
+ "version": "2.0.4-amigaos3-rc1",
+ "file": "LTris-2.0.4-amigaos3-rc1-source.tar.gz",
+ "size": 2989993,
+ "sha256": "900ad4b621c56f08d7322ac9f86d0c177f90146ddd914f2b5a8c08aeb1f9baf7",
+ "notes": "Complete corresponding source and build scripts for LTris2 2.0.4-amigaos3-rc1 with asset and dependency notices.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/ltris-source-2.0.4-amigaos3-rc1/LTris-2.0.4-amigaos3-rc1-source.tar.gz"
+}
