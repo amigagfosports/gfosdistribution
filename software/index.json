@@ -111,6 +111,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "puzzlepits",
+   "version": "0.0-amiga2-rc1",
+   "file": "puzzlepits-0.0-amiga2-rc1-68040.lha",
+   "size": 254917,
+   "sha256": "7d8524ee350e44a7dd6e8029ce8e2b75fbe25788478a3694109c1feb56518277",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/puzzlepits-0.0-amiga2-rc1/puzzlepits-0.0-amiga2-rc1-68040.lha",
+   "notes": "The Puzzle Pits for GFOS and AmigaOS 3.x, 68040 or 68060 with FPU. Original 1995 game data is included with the author's distribution notice. The game draws at 320 by 200. The GFOS lab verified level play and installed all 67 game files byte for byte. Release candidate. Audible audio was outside the lab test.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "icebreaker-source",
    "version": "2.2.1-amigaos3-rc1",
    "file": "IceBreaker-2.2.1-amigaos3-rc1-source.tar.gz",
@@ -188,6 +198,26 @@
    "sha256": "07d5bc980a56029d0c8279cca1cec0611bab17d280539632e4de095c31cf6b50",
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/chromiumbsu-0.9.16.1-amigaos3-rc1/ChromiumBSU-0.9.16.1-amigaos3-rc1-68040.lha",
    "notes": "Chromium B.S.U. for GFOS 68040/68060 with FPU, RTG, SDL2 and GL. Includes the game's artwork and sounds and the verified DejaVu font atlas. The GFOS lab played a level, verified all 92 installed files and checked early Installer cancellation. Release candidate. Publish with matching source (Distribution offer #31).",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "inertiablast-source",
+   "version": "0.93-gfos1-rc1",
+   "file": "InertiaBlast-0.93-gfos1-rc1-source.tar.gz",
+   "size": 443480,
+   "sha256": "55665d450046de1ae4ceede8a964bceb1dffd6a5d1360bae98009d616edfac30",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/inertiablast-source-0.93-gfos1-rc1/InertiaBlast-0.93-gfos1-rc1-source.tar.gz",
+   "notes": "Corresponding source of the Inertia Blast GFOS 68040 release candidate, including its build recipe, data and original attribution. Publish with the matching game archive.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "inertiablast",
+   "version": "0.93-gfos1-rc1",
+   "file": "InertiaBlast-0.93-gfos1-rc1-68040.lha",
+   "size": 216018,
+   "sha256": "67bb1f7f077ce9808191302eb82ae94285b0bcac104a0a998e93ff19bfffebae",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/inertiablast-0.93-gfos1-rc1/InertiaBlast-0.93-gfos1-rc1-68040.lha",
+   "notes": "Inertia Blast for GFOS and AmigaOS 3.x with a 68040/68060 and FPU, RTG and SDL2. The lab verified all 13 installed files and played Mission 1 with keyboard input. Includes the original game data and notices. Release candidate. Publish with matching source (Distribution offer #37).",
    "released": "2026-12-01"
   }
  ]
