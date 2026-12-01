@@ -371,6 +371,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "robbo-source",
+   "version": "0.68-amigaos3-rc1",
+   "file": "GNURobbo-0.68-amigaos3-rc1-source.tar.gz",
+   "size": 2177996,
+   "sha256": "f26f63c9ad902d861af67da642644f12066d4002ac9a02e7f18ba773650324e2",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/robbo-source-0.68-amigaos3-rc1/GNURobbo-0.68-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for GNU Robbo 0.68-amigaos3-rc1, with the data and font licence notices.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "robbo",
    "version": "0.68-amigaos3-rc1",
    "file": "GNURobbo-0.68-amigaos3-rc1-68040.lha",
