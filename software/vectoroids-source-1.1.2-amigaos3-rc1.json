@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "vectoroids-source",
+ "version": "1.1.2-amigaos3-rc1",
+ "file": "Vectoroids-1.1.2-amigaos3-rc1-source.tar.gz",
+ "size": 352143,
+ "sha256": "cec0322aa3d6b0e8226b87384452586a5ce827e8bc3d5be1b0405bd4fbe48c84",
+ "notes": "Complete corresponding source and build scripts for Vectoroids 1.1.2-amigaos3-rc1 with the asset notices.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/vectoroids-source-1.1.2-amigaos3-rc1/Vectoroids-1.1.2-amigaos3-rc1-source.tar.gz"
+}
