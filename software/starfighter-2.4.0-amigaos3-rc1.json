@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "starfighter",
+ "version": "2.4.0-amigaos3-rc1",
+ "file": "Starfighter-2.4.0-amigaos3-rc1-68040.lha",
+ "size": 46255676,
+ "sha256": "51b1efb25806fd4d8b7a23dc625bbb728871e170bda325fd3919c325f9401aa5",
+ "notes": "Project Starfighter for GFOS 68040 with FPU, RTG and SDL2. Includes licensed original game data. Installer installed 230 matching files. The first mission accepted movement, fire and pause, and quit returned to Workbench. All 233 release members match the tested archive after a CI-only change. Publish with matching source (Distribution offer #44).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/starfighter-2.4.0-amigaos3-rc1/Starfighter-2.4.0-amigaos3-rc1-68040.lha"
+}
