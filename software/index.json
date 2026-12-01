@@ -261,6 +261,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "abbaye",
+   "version": "2.0.5-amigaos3-rc1",
+   "file": "Abbaye-2.0.5-amigaos3-rc1-68040.lha",
+   "size": 1882832,
+   "sha256": "50fef878418e62581b42e1a6db996c614efcbf3304e59a3add490fd7bf1af8d8",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/abbaye-2.0.5-amigaos3-rc1/Abbaye-2.0.5-amigaos3-rc1-68040.lha",
+   "notes": "L'Abbaye des Morts for GFOS 68040/68060 with FPU, RTG and SDL2. Includes the original game, graphics, sounds and credits. The GFOS lab verified all 45 installed files and tested the opening scene and jump controls. Release candidate. Publish with matching source (Distribution offer #40).",
+   "released": "2026-12-01"
+  },
+  {
    "name": "sopwith-source",
    "version": "2.9.0-amiga2-rc2",
    "file": "sopwith-2.9.0-amiga2-rc2-source.tar.gz",
