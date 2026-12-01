@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "gnujump-source",
+ "version": "1.0.8-amiga1-rc1",
+ "file": "gnujump-1.0.8-amiga1-rc1-source.tar.gz",
+ "size": 3469846,
+ "sha256": "fa45fbea48b607698a7f4b0710da4ae3f0811084fc3b37eca2ff355095216b04",
+ "notes": "Matching GPLv3 source and original assets for GNUjump, with the pinned ACGame and acsdl12 sources.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/gnujump-source-1.0.8-amiga1-rc1/gnujump-1.0.8-amiga1-rc1-source.tar.gz"
+}
