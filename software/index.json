@@ -109,6 +109,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/anarch-1.1d-amiga1/anarch-1.1d-amiga1-68040.lha",
    "notes": "Anarch for GFOS and AmigaOS 3.x, 68040 or 68060 with FPU, AGA or RTG. All levels and assets are included. CC0 game with MIT ACGame. Installed and played in the GFOS lab. Audible audio and a physical controller were outside that lab test.",
    "released": "2026-12-01"
+  },
+  {
+   "name": "icebreaker-source",
+   "version": "2.2.1-amigaos3-rc1",
+   "file": "IceBreaker-2.2.1-amigaos3-rc1-source.tar.gz",
+   "size": 332842,
+   "sha256": "34622caf265a33827b6f0ebb894eb9b7705a3789c0b6b024b42ab2f78482981f",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/icebreaker-source-2.2.1-amigaos3-rc1/IceBreaker-2.2.1-amigaos3-rc1-source.tar.gz",
+   "notes": "Corresponding source for the IceBreaker 2.2.1 GFOS 68040 release candidate. Contains the game, data and build recipe at the commit used for the binary. Publish with the matching IceBreaker game archive.",
+   "released": "2026-12-01"
   }
  ]
 }
