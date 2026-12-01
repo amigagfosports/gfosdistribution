@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "supertransball2",
+ "version": "1.5-amiga2-rc1",
+ "file": "amigasupertransball2-1.5-amiga2-rc1-68040.lha",
+ "size": 527440,
+ "sha256": "c9c107c8e24c6ab6bf45333e14804fe7892543e2625a47e12b24aa339e7ff171",
+ "notes": "Super Transball 2 for GFOS and AmigaOS 3.x, 68040/68060 with FPU and RTG. Includes all original maps, effects and level packs. The GFOS lab installed all 57 files byte for byte and flew level one. Press Space at the opening logo and at the level start screen. Publish with matching source (Distribution offer #30).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/supertransball2-1.5-amiga2-rc1/amigasupertransball2-1.5-amiga2-rc1-68040.lha"
+}
