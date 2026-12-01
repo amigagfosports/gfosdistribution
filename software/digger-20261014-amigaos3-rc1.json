@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "digger",
+ "version": "20261014-amigaos3-rc1",
+ "file": "Digger-20261014-amigaos3-rc1-68040.lha",
+ "size": 255876,
+ "sha256": "3ae1cedf691f9577f27b6e05081cf340abcc3801e7d344e7de9585d413a7f9a1",
+ "notes": "Digger Remastered for GFOS on 68040. Complete game data included. Publish with matching source (Distribution offer #72).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/digger-20261014-amigaos3-rc1/Digger-20261014-amigaos3-rc1-68040.lha"
+}
