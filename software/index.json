@@ -671,6 +671,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "enigma-source",
+   "version": "1.30-amiga1-rc3",
+   "file": "enigma-1.30-amiga1-rc3-source.tar.gz",
+   "size": 42472750,
+   "sha256": "9d7e268aaf849e6d2e386b788333b74264c39aa43b57014876d62e436390f775",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/enigma-source-1.30-amiga1-rc3/enigma-1.30-amiga1-rc3-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Enigma 1.30-amiga1-rc3 (amigaenigma 46a4458b, PR #4). Includes the pinned Enigma and OXP sources used by the build and their notices. Replaces #80.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "enigma",
    "version": "1.30-amiga1-rc3",
    "file": "enigma-1.30-amiga1-rc3-68040.lha",
