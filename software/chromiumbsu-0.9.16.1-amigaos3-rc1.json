@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "chromiumbsu",
+ "version": "0.9.16.1-amigaos3-rc1",
+ "file": "ChromiumBSU-0.9.16.1-amigaos3-rc1-68040.lha",
+ "size": 1589226,
+ "sha256": "07d5bc980a56029d0c8279cca1cec0611bab17d280539632e4de095c31cf6b50",
+ "notes": "Chromium B.S.U. for GFOS 68040/68060 with FPU, RTG, SDL2 and GL. Includes the game's artwork and sounds and the verified DejaVu font atlas. The GFOS lab played a level, verified all 92 installed files and checked early Installer cancellation. Release candidate. Publish with matching source (Distribution offer #31).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/chromiumbsu-0.9.16.1-amigaos3-rc1/ChromiumBSU-0.9.16.1-amigaos3-rc1-68040.lha"
+}
