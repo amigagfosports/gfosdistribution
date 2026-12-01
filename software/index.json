@@ -691,6 +691,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "powdertoy",
+   "version": "100.1.400-amigaos3-rc3",
+   "file": "ThePowderToy-100.1.400-amigaos3-rc3-68040.lha",
+   "size": 2099314,
+   "sha256": "25732e0ff0322aab9a4884422765278916e6c0664cd17768cc637dfae9b2d6ff",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/powdertoy-100.1.400-amigaos3-rc3/ThePowderToy-100.1.400-amigaos3-rc3-68040.lha",
+   "notes": "The Powder Toy for GFOS on 68040, rc3. Fixes OPE-570: quitting after starting with ddir now returns to a working Shell (rc2 left the Shell on a freed folder lock). Starts at native scale with a fresh profile; simulation data and GFOpenBZip2 included. Tested in a GFOS lab: ddir RAM:ptdata, quit, RC 0, powder.pref written, Shell carries on. Publish with matching source (offer #86). Replaces #85.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "enigma-source",
    "version": "1.30-amiga1-rc3",
    "file": "enigma-1.30-amiga1-rc3-source.tar.gz",
