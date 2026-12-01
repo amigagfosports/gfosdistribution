@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "puzzlepits",
+ "version": "0.0-amiga2-rc1",
+ "file": "puzzlepits-0.0-amiga2-rc1-68040.lha",
+ "size": 254917,
+ "sha256": "7d8524ee350e44a7dd6e8029ce8e2b75fbe25788478a3694109c1feb56518277",
+ "notes": "The Puzzle Pits for GFOS and AmigaOS 3.x, 68040 or 68060 with FPU. Original 1995 game data is included with the author's distribution notice. The game draws at 320 by 200. The GFOS lab verified level play and installed all 67 game files byte for byte. Release candidate. Audible audio was outside the lab test.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/puzzlepits-0.0-amiga2-rc1/puzzlepits-0.0-amiga2-rc1-68040.lha"
+}
