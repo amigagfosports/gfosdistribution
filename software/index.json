@@ -309,6 +309,76 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lincity-source-2.12.0-amiga5-rc2/amigalincity-2.12.0-amiga5-rc2-source.tar.gz",
    "notes": "Complete corresponding source and build scripts for LinCity-NG 2.12.0-amiga5-rc2 (GPL), including the pinned libxml2 source and other bundled components with their notices.",
    "released": "2026-12-01"
+  },
+  {
+   "name": "meritous-source",
+   "version": "1.2-amiga1-rc1",
+   "file": "meritous-1.2-amiga1-rc1-source.tar.gz",
+   "size": 3027915,
+   "sha256": "3b3618b7f5503ff06eb36f819e574d762e8a49c580214c4835fa35d789f166fd",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/meritous-source-1.2-amiga1-rc1/meritous-1.2-amiga1-rc1-source.tar.gz",
+   "notes": "Corresponding GPL source and bundled dependency notices for Meritous 1.2-amiga1-rc1.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "meritous",
+   "version": "1.2-amiga1-rc1",
+   "file": "meritous-1.2-amiga1-rc1-68040.lha",
+   "size": 2641431,
+   "sha256": "f01be73c9ad40d989533b93bfb8a10ccb01847216d00ee86a01e910bd74b3aaa",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/meritous-1.2-amiga1-rc1/meritous-1.2-amiga1-rc1-68040.lha",
+   "notes": "Meritous for GFOS on 68040. The game includes its original levels, art and music. Publish with matching source (Distribution offer #58).",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "tecnoballz",
+   "version": "0.93.1-amigaos3-rc1",
+   "file": "TecnoballZ-0.93.1-amigaos3-rc1-68040.lha",
+   "size": 2747262,
+   "sha256": "9c71c0ed612fa284c3541d719c2e0df1389c034dcf4cc88bb64248a6af2fcbad",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/tecnoballz-0.93.1-amigaos3-rc1/TecnoballZ-0.93.1-amigaos3-rc1-68040.lha",
+   "notes": "TecnoballZ for GFOS on 68040. Its game data is included. The title and first game stage were tested in a GFOS lab. Publish with matching source (Distribution offer #60).",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "kobo-source",
+   "version": "0.6.0-amigaos3-rc1",
+   "file": "kobodeluxe-0.6.0-amigaos3-rc1-source.tar.gz",
+   "size": 2661100,
+   "sha256": "e9a6238abf49e7fbda28d54afb78b8e2b1684d885ed1e42d2750d6203cb3e2c6",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/kobo-source-0.6.0-amigaos3-rc1/kobodeluxe-0.6.0-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Kobo Deluxe 0.6.0-amigaos3-rc1, with upstream licences.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "kobo",
+   "version": "0.6.0-amigaos3-rc1",
+   "file": "kobodeluxe-0.6.0-amigaos3-rc1-68040.lha",
+   "size": 1736770,
+   "sha256": "289501c29a6c72cdcf6db459bd4f9b5baefb2c01aed771863fc0fb2bc16825e5",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/kobo-0.6.0-amigaos3-rc1/kobodeluxe-0.6.0-amigaos3-rc1-68040.lha",
+   "notes": "Kobo Deluxe for GFOS on 68040. Original data included, with native 320\u00d7240 gameplay. Publish with matching source (Distribution offer #64).",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "abe",
+   "version": "1.1-amigaos3-rc1",
+   "file": "Abe-1.1-amigaos3-rc1-68040.lha",
+   "size": 3250848,
+   "sha256": "582ed24965f789c6d18e3711152a90308f3777c26bf7dc83ebd04a6e70effce1",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/abe-1.1-amigaos3-rc1/Abe-1.1-amigaos3-rc1-68040.lha",
+   "notes": "Abe\u2019s Amazing Adventure for GFOS on 68040. Includes the original levels, graphics and game data. Publish with matching source (Distribution offer #66).",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "robbo",
+   "version": "0.68-amigaos3-rc1",
+   "file": "GNURobbo-0.68-amigaos3-rc1-68040.lha",
+   "size": 3383620,
+   "sha256": "b061024320b9ba760a9233eeaf1c6118d2d3c5eae137b754c901a23d1f8164ee",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/robbo-0.68-amigaos3-rc1/GNURobbo-0.68-amigaos3-rc1-68040.lha",
+   "notes": "GNU Robbo for GFOS on 68040. Includes the original level pack and graphics from the Debian source tree. Publish with matching source (Distribution offer #68).",
+   "released": "2026-12-01"
   }
  ]
 }
