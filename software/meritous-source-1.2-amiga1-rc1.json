@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "meritous-source",
+ "version": "1.2-amiga1-rc1",
+ "file": "meritous-1.2-amiga1-rc1-source.tar.gz",
+ "size": 3027915,
+ "sha256": "3b3618b7f5503ff06eb36f819e574d762e8a49c580214c4835fa35d789f166fd",
+ "notes": "Corresponding GPL source and bundled dependency notices for Meritous 1.2-amiga1-rc1.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/meritous-source-1.2-amiga1-rc1/meritous-1.2-amiga1-rc1-source.tar.gz"
+}
