@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "mrboom",
+ "version": "5.5-amiga2-rc1",
+ "file": "mrboom-5.5-amiga2-rc1-68040.lha",
+ "size": 2196413,
+ "sha256": "b34d85c52048c6e3b20eaae8f1eb0a240ff149716e70b3d844d3c8e861708ce7",
+ "notes": "Mr.Boom for GFOS and AmigaOS 3.x on a 68040 or 68060 with FPU. Includes the original 5.5 levels, art and sounds and the linked-component notices. All 44 installed files matched, and keyboard play and bomb input were checked in a local match in the GFOS lab. Release candidate.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/mrboom-5.5-amiga2-rc1/mrboom-5.5-amiga2-rc1-68040.lha"
+}
