@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "anarch",
+ "version": "1.1d-amiga1",
+ "file": "anarch-1.1d-amiga1-68040.lha",
+ "size": 122351,
+ "sha256": "3e2001080ca5b136c0573af2a51c12822975caf97fe4b506320e703af5ae2d64",
+ "notes": "Anarch for GFOS and AmigaOS 3.x, 68040 or 68060 with FPU, AGA or RTG. All levels and assets are included. CC0 game with MIT ACGame. Installed and played in the GFOS lab. Audible audio and a physical controller were outside that lab test.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/anarch-1.1d-amiga1/anarch-1.1d-amiga1-68040.lha"
+}
