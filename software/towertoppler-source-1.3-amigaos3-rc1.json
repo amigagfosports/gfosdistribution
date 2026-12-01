@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "towertoppler-source",
+ "version": "1.3-amigaos3-rc1",
+ "file": "Toppler-1.3-amigaos3-rc1-source.tar.gz",
+ "size": 3636032,
+ "sha256": "339ee7423a4c4bb41ff3d4e63e0f67336a36f3c993cd0c7ae5f30e12dfdd1a34",
+ "notes": "Complete corresponding source and build scripts for Tower Toppler 1.3-amigaos3-rc1 with the bundled data notices.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/towertoppler-source-1.3-amigaos3-rc1/Toppler-1.3-amigaos3-rc1-source.tar.gz"
+}
