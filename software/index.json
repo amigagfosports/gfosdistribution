@@ -659,6 +659,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/towertoppler-source-1.3-amigaos3-rc1/Toppler-1.3-amigaos3-rc1-source.tar.gz",
    "notes": "Complete corresponding source and build scripts for Tower Toppler 1.3-amigaos3-rc1 with the bundled data notices.",
    "released": "2026-12-01"
+  },
+  {
+   "name": "towertoppler",
+   "version": "1.3-amigaos3-rc1",
+   "file": "Toppler-1.3-amigaos3-rc1-68040.lha",
+   "size": 1920991,
+   "sha256": "6c7ceef0e0bdc43eda68b0cdb01ad877ac1c431722a00227e0aa577a546ecac4",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/towertoppler-1.3-amigaos3-rc1/Toppler-1.3-amigaos3-rc1-68040.lha",
+   "notes": "Tower Toppler for GFOS on 68040. Includes the original towers and music. Publish with matching source (Distribution offer #82).",
+   "released": "2026-12-01"
   }
  ]
 }
