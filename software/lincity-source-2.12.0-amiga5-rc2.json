@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "lincity-source",
+ "version": "2.12.0-amiga5-rc2",
+ "file": "amigalincity-2.12.0-amiga5-rc2-source.tar.gz",
+ "size": 117732590,
+ "sha256": "edf3f79c3eeba11674d8390343b369ccb4e8f56fb33c025d109b078f079386c3",
+ "notes": "Complete corresponding source and build scripts for LinCity-NG 2.12.0-amiga5-rc2 (GPL), including the pinned libxml2 source and other bundled components with their notices.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lincity-source-2.12.0-amiga5-rc2/amigalincity-2.12.0-amiga5-rc2-source.tar.gz"
+}
