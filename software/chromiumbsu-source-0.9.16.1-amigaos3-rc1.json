@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "chromiumbsu-source",
+ "version": "0.9.16.1-amigaos3-rc1",
+ "file": "ChromiumBSU-0.9.16.1-amigaos3-rc1-source.tar.gz",
+ "size": 2103198,
+ "sha256": "1cb34e0c38ed1ee69c34459be3638724ff7dad92e41cd1b45b7323c083fa27ed",
+ "notes": "Corresponding source for the Chromium B.S.U. GFOS 68040 release candidate. Includes the port sources, build recipe and game data. Publish with the matching game archive.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/chromiumbsu-source-0.9.16.1-amigaos3-rc1/ChromiumBSU-0.9.16.1-amigaos3-rc1-source.tar.gz"
+}
