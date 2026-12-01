@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "inertiablast",
+ "version": "0.93-gfos1-rc1",
+ "file": "InertiaBlast-0.93-gfos1-rc1-68040.lha",
+ "size": 216018,
+ "sha256": "67bb1f7f077ce9808191302eb82ae94285b0bcac104a0a998e93ff19bfffebae",
+ "notes": "Inertia Blast for GFOS and AmigaOS 3.x with a 68040/68060 and FPU, RTG and SDL2. The lab verified all 13 installed files and played Mission 1 with keyboard input. Includes the original game data and notices. Release candidate. Publish with matching source (Distribution offer #37).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/inertiablast-0.93-gfos1-rc1/InertiaBlast-0.93-gfos1-rc1-68040.lha"
+}
