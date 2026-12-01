@@ -379,6 +379,66 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/robbo-0.68-amigaos3-rc1/GNURobbo-0.68-amigaos3-rc1-68040.lha",
    "notes": "GNU Robbo for GFOS on 68040. Includes the original level pack and graphics from the Debian source tree. Publish with matching source (Distribution offer #68).",
    "released": "2026-12-01"
+  },
+  {
+   "name": "gigalomania",
+   "version": "1.0.1-amigaos3-rc1",
+   "file": "Gigalomania-1.0.1-amigaos3-rc1-68040.lha",
+   "size": 24160601,
+   "sha256": "04091ddcedf40c73399607806e55279efc0f90198197cd12206403b3df49b5ba",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/gigalomania-1.0.1-amigaos3-rc1/Gigalomania-1.0.1-amigaos3-rc1-68040.lha",
+   "notes": "Gigalomania 1.0.1 for GFOS on 68040. Original islands, art and sound data included. Publish with matching source (Distribution offer #70).",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "digger-source",
+   "version": "20261014-amigaos3-rc1",
+   "file": "Digger-20261014-amigaos3-rc1-source.tar.gz",
+   "size": 1462936,
+   "sha256": "7470b271380fc56996de90411f6da8527910f395b8eda228d67f26fdb77747f5",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/digger-source-20261014-amigaos3-rc1/Digger-20261014-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Digger Remastered 20261014-amigaos3-rc1, including the upstream notices.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "heroes-source",
+   "version": "0.21-amigaos3-rc1",
+   "file": "Heroes-0.21-amigaos3-rc1-source.tar.gz",
+   "size": 3325823,
+   "sha256": "8570b76328f205fbc85284c39e8d5ecd3cb2cb7d6d52c50ecc9ac9591d443110",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/heroes-source-0.21-amigaos3-rc1/Heroes-0.21-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Heroes 0.21-amigaos3-rc1, with source and notices for the bundled components.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "ltris-source",
+   "version": "2.0.4-amigaos3-rc1",
+   "file": "LTris-2.0.4-amigaos3-rc1-source.tar.gz",
+   "size": 2989993,
+   "sha256": "900ad4b621c56f08d7322ac9f86d0c177f90146ddd914f2b5a8c08aeb1f9baf7",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/ltris-source-2.0.4-amigaos3-rc1/LTris-2.0.4-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for LTris2 2.0.4-amigaos3-rc1 with asset and dependency notices.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "vectoroids-source",
+   "version": "1.1.2-amigaos3-rc1",
+   "file": "Vectoroids-1.1.2-amigaos3-rc1-source.tar.gz",
+   "size": 352143,
+   "sha256": "cec0322aa3d6b0e8226b87384452586a5ce827e8bc3d5be1b0405bd4fbe48c84",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/vectoroids-source-1.1.2-amigaos3-rc1/Vectoroids-1.1.2-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Vectoroids 1.1.2-amigaos3-rc1 with the asset notices.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "towertoppler-source",
+   "version": "1.3-amigaos3-rc1",
+   "file": "Toppler-1.3-amigaos3-rc1-source.tar.gz",
+   "size": 3636032,
+   "sha256": "339ee7423a4c4bb41ff3d4e63e0f67336a36f3c993cd0c7ae5f30e12dfdd1a34",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/towertoppler-source-1.3-amigaos3-rc1/Toppler-1.3-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Tower Toppler 1.3-amigaos3-rc1 with the bundled data notices.",
+   "released": "2026-12-01"
   }
  ]
 }
