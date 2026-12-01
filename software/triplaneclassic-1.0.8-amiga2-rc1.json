@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "triplaneclassic",
+ "version": "1.0.8-amiga2-rc1",
+ "file": "triplane-1.0.8-amiga2-rc1-68040.lha",
+ "size": 1919714,
+ "sha256": "f6685024a3bae2ed9be83db7eaa578308eb8d259de78f3edc049754e58941e63",
+ "notes": "Triplane Classic for GFOS 68040/68060 with FPU. Includes original graphics, missions and sound. Verified installed game, pilot creation, first mission controls and return to Workbench. Publish with matching source (Distribution offer #48).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/triplaneclassic-1.0.8-amiga2-rc1/triplane-1.0.8-amiga2-rc1-68040.lha"
+}
