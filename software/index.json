@@ -421,6 +421,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "lincity",
+   "version": "2.12.0-amiga5-rc2",
+   "file": "amigalincity-2.12.0-amiga5-rc2-68040.lha",
+   "size": 51863983,
+   "sha256": "48912d2efa630d850dab51632fbd662181345325a59daafd08e45cecbf9e2aba",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lincity-2.12.0-amiga5-rc2/amigalincity-2.12.0-amiga5-rc2-68040.lha",
+   "notes": "LinCity-NG for GFOS on 68040. The original game data is included. Clean installation and native launch verified. Publish with matching source (Distribution offer #56).",
+   "released": "2026-12-01"
+  },
+  {
    "name": "meritous-source",
    "version": "1.2-amiga1-rc1",
    "file": "meritous-1.2-amiga1-rc1-source.tar.gz",
