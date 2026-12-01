@@ -669,6 +669,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/towertoppler-1.3-amigaos3-rc1/Toppler-1.3-amigaos3-rc1-68040.lha",
    "notes": "Tower Toppler for GFOS on 68040. Includes the original towers and music. Publish with matching source (Distribution offer #82).",
    "released": "2026-12-01"
+  },
+  {
+   "name": "enigma",
+   "version": "1.30-amiga1-rc3",
+   "file": "enigma-1.30-amiga1-rc3-68040.lha",
+   "size": 44102576,
+   "sha256": "9616315d77c5e042425e581fc327f6e8f769f2e71863bb8179faee2b71e90551",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/enigma-1.30-amiga1-rc3/enigma-1.30-amiga1-rc3-68040.lha",
+   "notes": "Enigma for GFOS on 68040, rc3. Fixes OPE-570: Quit no longer ends in Guru 81000005. The original puzzles, art and sounds are included; online level downloads are disabled for this candidate. Tested in a GFOS lab with sound on and a level loaded: Quit returns to the Shell, RC 0. Publish with matching source (offer #88). Replaces #81.",
+   "released": "2026-12-01"
   }
  ]
 }
