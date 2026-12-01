@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "tecnoballz",
+ "version": "0.93.1-amigaos3-rc1",
+ "file": "TecnoballZ-0.93.1-amigaos3-rc1-68040.lha",
+ "size": 2747262,
+ "sha256": "9c71c0ed612fa284c3541d719c2e0df1389c034dcf4cc88bb64248a6af2fcbad",
+ "notes": "TecnoballZ for GFOS on 68040. Its game data is included. The title and first game stage were tested in a GFOS lab. Publish with matching source (Distribution offer #60).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/tecnoballz-0.93.1-amigaos3-rc1/TecnoballZ-0.93.1-amigaos3-rc1-68040.lha"
+}
