@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "powermanga-source",
+ "version": "0.94.0-amigaos3-rc1",
+ "file": "powermanga-0.94.0-amigaos3-rc1-source.tar.gz",
+ "size": 12089985,
+ "sha256": "544562300c3334c165b755161a263bad7e486b1810863bfc03130c8ca83cad6f",
+ "notes": "Matching GPLv3-or-later source for Powermanga, with original data, artists\u2019 credits and the GFOS RGB565 fix.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/powermanga-source-0.94.0-amigaos3-rc1/powermanga-0.94.0-amigaos3-rc1-source.tar.gz"
+}
