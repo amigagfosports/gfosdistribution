@@ -119,6 +119,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/icebreaker-source-2.2.1-amigaos3-rc1/IceBreaker-2.2.1-amigaos3-rc1-source.tar.gz",
    "notes": "Corresponding source for the IceBreaker 2.2.1 GFOS 68040 release candidate. Contains the game, data and build recipe at the commit used for the binary. Publish with the matching IceBreaker game archive.",
    "released": "2026-12-01"
+  },
+  {
+   "name": "icebreaker",
+   "version": "2.2.1-amigaos3-rc1",
+   "file": "IceBreaker-2.2.1-amigaos3-rc1-68040.lha",
+   "size": 345559,
+   "sha256": "95c4ae8aabb0c15fb1ec5b6bf86b6bc68478c3206ea0176b4b9b5cfcda5eb947",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/icebreaker-2.2.1-amigaos3-rc1/IceBreaker-2.2.1-amigaos3-rc1-68040.lha",
+   "notes": "IceBreaker 2.2.1 for GFOS 68040/68060 with FPU and RTG. Includes the game, themes and sound effects. Installed and played level one in the GFOS lab. Audible audio was outside the lab test. Publish with matching source (Distribution offer #27).",
+   "released": "2026-12-01"
   }
  ]
 }
