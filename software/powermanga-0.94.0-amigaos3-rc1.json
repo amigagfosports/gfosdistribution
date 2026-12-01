@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "powermanga",
+ "version": "0.94.0-amigaos3-rc1",
+ "file": "powermanga-0.94.0-amigaos3-rc1-68040.lha",
+ "size": 6941004,
+ "sha256": "f6d5d1702ff930e23c1351ca3a5f8e60a8b29ec4fe001bb604fb3eda9a0e0c6e",
+ "notes": "Powermanga for GFOS 68040/68060 with FPU and SDL2. Original data included. The native 320 \u00d7 200 RGB565 screen launched and the first level accepted movement, fire and pause. Publish with matching source (Distribution offer #50).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/powermanga-0.94.0-amigaos3-rc1/powermanga-0.94.0-amigaos3-rc1-68040.lha"
+}
