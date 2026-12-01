@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "icebreaker-source",
+ "version": "2.2.1-amigaos3-rc1",
+ "file": "IceBreaker-2.2.1-amigaos3-rc1-source.tar.gz",
+ "size": 332842,
+ "sha256": "34622caf265a33827b6f0ebb894eb9b7705a3789c0b6b024b42ab2f78482981f",
+ "notes": "Corresponding source for the IceBreaker 2.2.1 GFOS 68040 release candidate. Contains the game, data and build recipe at the commit used for the binary. Publish with the matching IceBreaker game archive.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/icebreaker-source-2.2.1-amigaos3-rc1/IceBreaker-2.2.1-amigaos3-rc1-source.tar.gz"
+}
