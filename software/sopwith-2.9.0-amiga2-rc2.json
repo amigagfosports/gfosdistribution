@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "sopwith",
+ "version": "2.9.0-amiga2-rc2",
+ "file": "sopwith-2.9.0-amiga2-rc2-68040.lha",
+ "size": 136486,
+ "sha256": "01cf843ef7ee7d46e23091a6cda40541ec56f30d26346c958a9e25e615c262ba",
+ "notes": "SDL Sopwith for GFOS 68040 or 68060 with FPU. No game data to add. Verified the native Workbench Installer, fresh install, early cancel, save-file preservation on update and single-player flight. Release candidate. Publish with matching source (Distribution offer #42).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/sopwith-2.9.0-amiga2-rc2/sopwith-2.9.0-amiga2-rc2-68040.lha"
+}
