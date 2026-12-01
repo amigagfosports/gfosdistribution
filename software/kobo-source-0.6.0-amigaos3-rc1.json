@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "kobo-source",
+ "version": "0.6.0-amigaos3-rc1",
+ "file": "kobodeluxe-0.6.0-amigaos3-rc1-source.tar.gz",
+ "size": 2661100,
+ "sha256": "e9a6238abf49e7fbda28d54afb78b8e2b1684d885ed1e42d2750d6203cb3e2c6",
+ "notes": "Complete corresponding source and build scripts for Kobo Deluxe 0.6.0-amigaos3-rc1, with upstream licences.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/kobo-source-0.6.0-amigaos3-rc1/kobodeluxe-0.6.0-amigaos3-rc1-source.tar.gz"
+}
