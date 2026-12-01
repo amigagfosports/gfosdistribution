@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "meritous",
+ "version": "1.2-amiga1-rc1",
+ "file": "meritous-1.2-amiga1-rc1-68040.lha",
+ "size": 2641431,
+ "sha256": "f01be73c9ad40d989533b93bfb8a10ccb01847216d00ee86a01e910bd74b3aaa",
+ "notes": "Meritous for GFOS on 68040. The game includes its original levels, art and music. Publish with matching source (Distribution offer #58).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/meritous-1.2-amiga1-rc1/meritous-1.2-amiga1-rc1-68040.lha"
+}
