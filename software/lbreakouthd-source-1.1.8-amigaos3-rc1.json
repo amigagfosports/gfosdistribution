@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "lbreakouthd-source",
+ "version": "1.1.8-amigaos3-rc1",
+ "file": "lbreakouthd-1.1.8-amigaos3-rc1-source.tar.gz",
+ "size": 38860628,
+ "sha256": "49c04ee4d2efd2b10e86e34d5b1d91edfe03f40d1acd263133c79447136e7e1b",
+ "notes": "Corresponding source for the LBreakoutHD GFOS 68040 release candidate. Includes the port sources, build recipe and game data. Publish with the matching game archive.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lbreakouthd-source-1.1.8-amigaos3-rc1/lbreakouthd-1.1.8-amigaos3-rc1-source.tar.gz"
+}
