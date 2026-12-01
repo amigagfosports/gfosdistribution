@@ -601,6 +601,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "heroes",
+   "version": "0.21-amigaos3-rc1",
+   "file": "Heroes-0.21-amigaos3-rc1-68040.lha",
+   "size": 2581925,
+   "sha256": "674c8df5cedb2619d8c70ddc36f7372cef7495cfd553e8735867b11779952130",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/heroes-0.21-amigaos3-rc1/Heroes-0.21-amigaos3-rc1-68040.lha",
+   "notes": "Heroes for GFOS on 68040. Includes its levels, tilesets, music and sound data. Publish with matching source (Distribution offer #74).",
+   "released": "2026-12-01"
+  },
+  {
    "name": "ltris-source",
    "version": "2.0.4-amigaos3-rc1",
    "file": "LTris-2.0.4-amigaos3-rc1-source.tar.gz",
