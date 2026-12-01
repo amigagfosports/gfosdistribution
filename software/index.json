@@ -141,6 +141,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "davegnukem",
+   "version": "1.0.3-amiga2-rc1",
+   "file": "davegnukem-1.0.3-amiga2-rc1-68040.lha",
+   "size": 20886514,
+   "sha256": "06282dac7b3d8ed9833e13ec1d56cd8982999f8e9d92b69116cc896236e78ed7",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/davegnukem-1.0.3-amiga2-rc1/davegnukem-1.0.3-amiga2-rc1-68040.lha",
+   "notes": "Dave Gnukem 1.0.3 for GFOS and AmigaOS 3.x, 68040 or 68060 with FPU and RTG. Bundles the verified official 1.0.3 data and original credits, including music by Eric Matyas (soundimage.org). The installed game entered its first level and responded to keyboard movement in the GFOS lab. Release candidate.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "supertransball2-source",
    "version": "1.5-amiga2-rc1",
    "file": "amigasupertransball2-1.5-amiga2-rc1-source.tar.gz",
