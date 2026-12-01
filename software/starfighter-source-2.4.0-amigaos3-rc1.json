@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "starfighter-source",
+ "version": "2.4.0-amigaos3-rc1",
+ "file": "Starfighter-2.4.0-amigaos3-rc1-source.tar.gz",
+ "size": 50367471,
+ "sha256": "e761798f5ad6b073c46b191a2e44ef4073bc75e7ff0b611dbbf65fc7bf3187a2",
+ "notes": "Corresponding source for the Project Starfighter GFOS 68040 release candidate. Includes original game data, credits and licence notices.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/starfighter-source-2.4.0-amigaos3-rc1/Starfighter-2.4.0-amigaos3-rc1-source.tar.gz"
+}
