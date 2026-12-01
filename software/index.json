@@ -231,6 +231,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "abbaye-source",
+   "version": "2.0.5-amigaos3-rc1",
+   "file": "Abbaye-2.0.5-amigaos3-rc1-source.tar.gz",
+   "size": 2032267,
+   "sha256": "1f27304a80b242bc5281aa66d82709a7cc86866f80a9295ded78613b95ba3444",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/abbaye-source-2.0.5-amigaos3-rc1/Abbaye-2.0.5-amigaos3-rc1-source.tar.gz",
+   "notes": "Corresponding GPLv3 source for the L'Abbaye des Morts GFOS 68040 release candidate, including the build recipe and original asset credits. Publish with the matching game archive.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "sopwith-source",
    "version": "2.9.0-amiga2-rc2",
    "file": "sopwith-2.9.0-amiga2-rc2-source.tar.gz",
