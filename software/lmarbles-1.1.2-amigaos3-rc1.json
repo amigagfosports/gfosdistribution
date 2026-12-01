@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "lmarbles",
+ "version": "1.1.2-amigaos3-rc1",
+ "file": "LMarbles-1.1.2-amigaos3-rc1-68040.lha",
+ "size": 965963,
+ "sha256": "dac73d747300504d4b25af1de8ae001fd6200fd004c9beef78333aac10b2f75f",
+ "notes": "LMarbles for GFOS on 68040. Original levels and art included. Clean installation and in-game keyboard and mouse tested. Publish with matching source (Distribution offer #62).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lmarbles-1.1.2-amigaos3-rc1/LMarbles-1.1.2-amigaos3-rc1-68040.lha"
+}
