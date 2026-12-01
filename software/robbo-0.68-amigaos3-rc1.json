@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "robbo",
+ "version": "0.68-amigaos3-rc1",
+ "file": "GNURobbo-0.68-amigaos3-rc1-68040.lha",
+ "size": 3383620,
+ "sha256": "b061024320b9ba760a9233eeaf1c6118d2d3c5eae137b754c901a23d1f8164ee",
+ "notes": "GNU Robbo for GFOS on 68040. Includes the original level pack and graphics from the Debian source tree. Publish with matching source (Distribution offer #68).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/robbo-0.68-amigaos3-rc1/GNURobbo-0.68-amigaos3-rc1-68040.lha"
+}
