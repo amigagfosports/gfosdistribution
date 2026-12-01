@@ -381,6 +381,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "gigalomania-source",
+   "version": "1.0.1-amigaos3-rc1",
+   "file": "Gigalomania-1.0.1-amigaos3-rc1-source.tar.gz",
+   "size": 23736280,
+   "sha256": "bd5c5a88d9afa71d06ef03e78f09d167f520faa2f8a8ba2975fd868a463c5eeb",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/gigalomania-source-1.0.1-amigaos3-rc1/Gigalomania-1.0.1-amigaos3-rc1-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for Gigalomania 1.0.1-amigaos3-rc1, including original game data and credits.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "gigalomania",
    "version": "1.0.1-amigaos3-rc1",
    "file": "Gigalomania-1.0.1-amigaos3-rc1-68040.lha",
