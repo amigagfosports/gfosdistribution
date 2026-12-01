@@ -229,6 +229,26 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/inertiablast-0.93-gfos1-rc1/InertiaBlast-0.93-gfos1-rc1-68040.lha",
    "notes": "Inertia Blast for GFOS and AmigaOS 3.x with a 68040/68060 and FPU, RTG and SDL2. The lab verified all 13 installed files and played Mission 1 with keyboard input. Includes the original game data and notices. Release candidate. Publish with matching source (Distribution offer #37).",
    "released": "2026-12-01"
+  },
+  {
+   "name": "sopwith-source",
+   "version": "2.9.0-amiga2-rc2",
+   "file": "sopwith-2.9.0-amiga2-rc2-source.tar.gz",
+   "size": 1084225,
+   "sha256": "e19380ad26395f73180de8136f076d4bf39b20f1cda39fa24d540c5049c7e91c",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/sopwith-source-2.9.0-amiga2-rc2/sopwith-2.9.0-amiga2-rc2-source.tar.gz",
+   "notes": "Corresponding SDL Sopwith GPL source for the GFOS 68040 candidate, with the pinned ACGame source, licences and build instructions.",
+   "released": "2026-12-01"
+  },
+  {
+   "name": "starfighter-source",
+   "version": "2.4.0-amigaos3-rc1",
+   "file": "Starfighter-2.4.0-amigaos3-rc1-source.tar.gz",
+   "size": 50367471,
+   "sha256": "e761798f5ad6b073c46b191a2e44ef4073bc75e7ff0b611dbbf65fc7bf3187a2",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/starfighter-source-2.4.0-amigaos3-rc1/Starfighter-2.4.0-amigaos3-rc1-source.tar.gz",
+   "notes": "Corresponding source for the Project Starfighter GFOS 68040 release candidate. Includes original game data, credits and licence notices.",
+   "released": "2026-12-01"
   }
  ]
 }
