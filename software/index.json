@@ -241,6 +241,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "teeworlds",
+   "version": "0.7.5-amigaos3-rc2",
+   "file": "Teeworlds-0.7.5-amigaos3-rc2-68040.lha",
+   "size": 9855044,
+   "sha256": "2b0189386c738a794087442ec431c427a4e8a715594ba202e9dddc53b29bdf46",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/teeworlds-0.7.5-amigaos3-rc2/Teeworlds-0.7.5-amigaos3-rc2-68040.lha",
+   "notes": "Teeworlds 0.7.5 for GFOS 68040/68060 with FPU, SDL2, GL and an IPv4 TCP/IP stack. Includes the client, server and all verified original maps and translations. The exact archive installed all 675 files byte for byte. The installed client joined and moved in a real match against the installed server over loopback in the GFOS lab. Release candidate.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "abbaye-source",
    "version": "2.0.5-amigaos3-rc1",
    "file": "Abbaye-2.0.5-amigaos3-rc1-source.tar.gz",
