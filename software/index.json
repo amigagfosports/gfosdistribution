@@ -671,6 +671,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "powdertoy-source",
+   "version": "100.1.400-amigaos3-rc3",
+   "file": "ThePowderToy-100.1.400-amigaos3-rc3-source.tar.gz",
+   "size": 1888024,
+   "sha256": "dc7655e19ced0a6ece451d0b677b3d0eb491c39fa2be5d8f111414709020c15e",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/powdertoy-source-100.1.400-amigaos3-rc3/ThePowderToy-100.1.400-amigaos3-rc3-source.tar.gz",
+   "notes": "Complete corresponding source and build scripts for The Powder Toy 100.1.400-amigaos3-rc3 (amigapowdertoy 2dfdf176, PR #3), including the exact GFOpenBZip2 and upstream bzip2 sources. Replaces #84.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "enigma-source",
    "version": "1.30-amiga1-rc3",
    "file": "enigma-1.30-amiga1-rc3-source.tar.gz",
