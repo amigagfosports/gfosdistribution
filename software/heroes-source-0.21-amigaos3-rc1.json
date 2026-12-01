@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "heroes-source",
+ "version": "0.21-amigaos3-rc1",
+ "file": "Heroes-0.21-amigaos3-rc1-source.tar.gz",
+ "size": 3325823,
+ "sha256": "8570b76328f205fbc85284c39e8d5ecd3cb2cb7d6d52c50ecc9ac9591d443110",
+ "notes": "Complete corresponding source and build scripts for Heroes 0.21-amigaos3-rc1, with source and notices for the bundled components.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/heroes-source-0.21-amigaos3-rc1/Heroes-0.21-amigaos3-rc1-source.tar.gz"
+}
