@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "digger-source",
+ "version": "20261014-amigaos3-rc1",
+ "file": "Digger-20261014-amigaos3-rc1-source.tar.gz",
+ "size": 1462936,
+ "sha256": "7470b271380fc56996de90411f6da8527910f395b8eda228d67f26fdb77747f5",
+ "notes": "Complete corresponding source and build scripts for Digger Remastered 20261014-amigaos3-rc1, including the upstream notices.",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/digger-source-20261014-amigaos3-rc1/Digger-20261014-amigaos3-rc1-source.tar.gz"
+}
