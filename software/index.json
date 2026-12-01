@@ -129,6 +129,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/icebreaker-2.2.1-amigaos3-rc1/IceBreaker-2.2.1-amigaos3-rc1-68040.lha",
    "notes": "IceBreaker 2.2.1 for GFOS 68040/68060 with FPU and RTG. Includes the game, themes and sound effects. Installed and played level one in the GFOS lab. Audible audio was outside the lab test. Publish with matching source (Distribution offer #27).",
    "released": "2026-12-01"
+  },
+  {
+   "name": "supertransball2-source",
+   "version": "1.5-amiga2-rc1",
+   "file": "amigasupertransball2-1.5-amiga2-rc1-source.tar.gz",
+   "size": 384842,
+   "sha256": "f4d47967d3ff5ab9e5193376f3e608fe15d1d08f6eaa73971bac837d11e286a8",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/supertransball2-source-1.5-amiga2-rc1/amigasupertransball2-1.5-amiga2-rc1-source.tar.gz",
+   "notes": "Corresponding source for the Super Transball 2 GFOS 68040 release candidate. Includes the port sources, build recipe and game data. Publish with the matching game archive.",
+   "released": "2026-12-01"
   }
  ]
 }
