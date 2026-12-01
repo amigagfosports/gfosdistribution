@@ -159,6 +159,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/supertransball2-1.5-amiga2-rc1/amigasupertransball2-1.5-amiga2-rc1-68040.lha",
    "notes": "Super Transball 2 for GFOS and AmigaOS 3.x, 68040/68060 with FPU and RTG. Includes all original maps, effects and level packs. The GFOS lab installed all 57 files byte for byte and flew level one. Press Space at the opening logo and at the level start screen. Publish with matching source (Distribution offer #30).",
    "released": "2026-12-01"
+  },
+  {
+   "name": "lbreakouthd",
+   "version": "1.1.8-amigaos3-rc1",
+   "file": "lbreakouthd-1.1.8-amigaos3-rc1-68040.lha",
+   "size": 4928057,
+   "sha256": "b579746b45598d9b8e8dc3f09a264ee3239d7ebb3ed1a6b57678ee7b8ce717ad",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/lbreakouthd-1.1.8-amigaos3-rc1/lbreakouthd-1.1.8-amigaos3-rc1-68040.lha",
+   "notes": "LBreakoutHD 1.1.8 for GFOS 68040/68060 with FPU, RTG and a 16:9 screen mode. Includes the original levels and Standard theme. Verified all 200 installed files in the GFOS lab and played the original levels. Release candidate. Publish with matching source (Distribution offer #32).",
+   "released": "2026-12-01"
   }
  ]
 }
