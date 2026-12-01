@@ -271,6 +271,16 @@
    "released": "2026-12-01"
   },
   {
+   "name": "triplaneclassic-source",
+   "version": "1.0.8-amiga2-rc1",
+   "file": "triplane-1.0.8-amiga2-rc1-source.tar.gz",
+   "size": 3678850,
+   "sha256": "cb9fa9d6f9b7e9b0b3702a6e0b43d2491de4753bfce8be27dfd53318dce3388b",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/triplaneclassic-source-1.0.8-amiga2-rc1/triplane-1.0.8-amiga2-rc1-source.tar.gz",
+   "notes": "Corresponding GPLv3-or-later Triplane Classic source, data sources and pinned ACGame and acsdl12 sources.",
+   "released": "2026-12-01"
+  },
+  {
    "name": "triplaneclassic",
    "version": "1.0.8-amiga2-rc1",
    "file": "triplane-1.0.8-amiga2-rc1-68040.lha",
