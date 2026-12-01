@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "crimsonfields",
+ "version": "0.5.3-amigaos3-rc2",
+ "file": "CrimsonFields-0.5.3-amigaos3-rc2-68040.lha",
+ "size": 1589479,
+ "sha256": "82b26cea518cedef60150bceb6de284471ba6af8cc920d79e65cb4e11fdc448e",
+ "notes": "Crimson Fields on GFOS 68040/68060 with FPU, RTG and SDL2. Includes original maps, art, sound and music. Clean install and unit movement in an AI skirmish verified. Publish with matching source (Distribution offer #46).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/crimsonfields-0.5.3-amigaos3-rc2/CrimsonFields-0.5.3-amigaos3-rc2-68040.lha"
+}
