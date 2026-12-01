@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "gigalomania",
+ "version": "1.0.1-amigaos3-rc1",
+ "file": "Gigalomania-1.0.1-amigaos3-rc1-68040.lha",
+ "size": 24160601,
+ "sha256": "04091ddcedf40c73399607806e55279efc0f90198197cd12206403b3df49b5ba",
+ "notes": "Gigalomania 1.0.1 for GFOS on 68040. Original islands, art and sound data included. Publish with matching source (Distribution offer #70).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/gigalomania-1.0.1-amigaos3-rc1/Gigalomania-1.0.1-amigaos3-rc1-68040.lha"
+}
