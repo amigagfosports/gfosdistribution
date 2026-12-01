@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "vectoroids",
+ "version": "1.1.2-amigaos3-rc1",
+ "file": "Vectoroids-1.1.2-amigaos3-rc1-68040.lha",
+ "size": 379180,
+ "sha256": "b029f64254e46d22bfead00eee01c68ae90a0488aab73c3c6f335a83a2e31067",
+ "notes": "Vectoroids for GFOS on 68040. Includes its original game data. Publish with matching source (Distribution offer #78).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/vectoroids-1.1.2-amigaos3-rc1/Vectoroids-1.1.2-amigaos3-rc1-68040.lha"
+}
