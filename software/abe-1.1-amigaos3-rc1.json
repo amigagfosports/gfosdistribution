@@ -1,0 +1,11 @@
+{
+ "kind": "software",
+ "name": "abe",
+ "version": "1.1-amigaos3-rc1",
+ "file": "Abe-1.1-amigaos3-rc1-68040.lha",
+ "size": 3250848,
+ "sha256": "582ed24965f789c6d18e3711152a90308f3777c26bf7dc83ebd04a6e70effce1",
+ "notes": "Abe\u2019s Amazing Adventure for GFOS on 68040. Includes the original levels, graphics and game data. Publish with matching source (Distribution offer #66).",
+ "released": "2026-12-01",
+ "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/abe-1.1-amigaos3-rc1/Abe-1.1-amigaos3-rc1-68040.lha"
+}
