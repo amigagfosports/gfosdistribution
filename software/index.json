@@ -99,6 +99,16 @@
    "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/amigadoom64ex-gfos-20261128-rc1/Doom64EX-Classic-gfos-20261128-rc1-68040.lha",
    "notes": "Doom64EX Classic for GFOS on 68040 with FPU, GFOpenGPU OpenGL and SDL3. The exact game binary reached MAP01 with keyboard input in a GFOS lab. Includes WadGen, corresponding source and licences. Requires a player-supplied original Doom 64 cartridge dump. The GFOS audio backend uses GFOpenSynth.",
    "released": "2026-11-28"
+  },
+  {
+   "name": "anarch",
+   "version": "1.1d-amiga1",
+   "file": "anarch-1.1d-amiga1-68040.lha",
+   "size": 122351,
+   "sha256": "3e2001080ca5b136c0573af2a51c12822975caf97fe4b506320e703af5ae2d64",
+   "url": "https://github.com/amigagfosports/gfosdistribution/releases/download/anarch-1.1d-amiga1/anarch-1.1d-amiga1-68040.lha",
+   "notes": "Anarch for GFOS and AmigaOS 3.x, 68040 or 68060 with FPU, AGA or RTG. All levels and assets are included. CC0 game with MIT ACGame. Installed and played in the GFOS lab. Audible audio and a physical controller were outside that lab test.",
+   "released": "2026-12-01"
   }
  ]
 }
